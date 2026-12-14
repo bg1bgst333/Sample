@@ -1,0 +1,19 @@
+﻿Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "MONTHCAL_CLASS", "MONTHCAL_CLASS\MONTHCAL_CLASS.vcproj", "{AFEB1CA0-2E64-489B-80E0-CBBE86D4D3BC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AFEB1CA0-2E64-489B-80E0-CBBE86D4D3BC}.Debug|Win32.ActiveCfg = Debug|Win32
+		{AFEB1CA0-2E64-489B-80E0-CBBE86D4D3BC}.Debug|Win32.Build.0 = Debug|Win32
+		{AFEB1CA0-2E64-489B-80E0-CBBE86D4D3BC}.Release|Win32.ActiveCfg = Release|Win32
+		{AFEB1CA0-2E64-489B-80E0-CBBE86D4D3BC}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
