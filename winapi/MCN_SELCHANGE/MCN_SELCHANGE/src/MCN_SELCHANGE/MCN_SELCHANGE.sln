@@ -1,0 +1,19 @@
+﻿Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "MCN_SELCHANGE", "MCN_SELCHANGE\MCN_SELCHANGE.vcproj", "{ADE2378B-3130-4BBF-92A1-F519EC4EFEDC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ADE2378B-3130-4BBF-92A1-F519EC4EFEDC}.Debug|Win32.ActiveCfg = Debug|Win32
+		{ADE2378B-3130-4BBF-92A1-F519EC4EFEDC}.Debug|Win32.Build.0 = Debug|Win32
+		{ADE2378B-3130-4BBF-92A1-F519EC4EFEDC}.Release|Win32.ActiveCfg = Release|Win32
+		{ADE2378B-3130-4BBF-92A1-F519EC4EFEDC}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
