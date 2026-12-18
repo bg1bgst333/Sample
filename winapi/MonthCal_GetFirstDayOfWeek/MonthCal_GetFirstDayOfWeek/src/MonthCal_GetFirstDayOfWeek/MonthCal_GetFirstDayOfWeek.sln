@@ -1,0 +1,19 @@
+﻿Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "MonthCal_GetFirstDayOfWeek", "MonthCal_GetFirstDayOfWeek\MonthCal_GetFirstDayOfWeek.vcproj", "{A531F64B-3217-4C17-BB99-AA6F430D803A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A531F64B-3217-4C17-BB99-AA6F430D803A}.Debug|Win32.ActiveCfg = Debug|Win32
+		{A531F64B-3217-4C17-BB99-AA6F430D803A}.Debug|Win32.Build.0 = Debug|Win32
+		{A531F64B-3217-4C17-BB99-AA6F430D803A}.Release|Win32.ActiveCfg = Release|Win32
+		{A531F64B-3217-4C17-BB99-AA6F430D803A}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
