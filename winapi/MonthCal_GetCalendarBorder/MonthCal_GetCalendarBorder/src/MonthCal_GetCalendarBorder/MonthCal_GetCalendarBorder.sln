@@ -1,0 +1,19 @@
+﻿Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "MonthCal_GetCalendarBorder", "MonthCal_GetCalendarBorder\MonthCal_GetCalendarBorder.vcproj", "{CFB8BB6C-BD38-48C0-9931-93C0608F860B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CFB8BB6C-BD38-48C0-9931-93C0608F860B}.Debug|Win32.ActiveCfg = Debug|Win32
+		{CFB8BB6C-BD38-48C0-9931-93C0608F860B}.Debug|Win32.Build.0 = Debug|Win32
+		{CFB8BB6C-BD38-48C0-9931-93C0608F860B}.Release|Win32.ActiveCfg = Release|Win32
+		{CFB8BB6C-BD38-48C0-9931-93C0608F860B}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
