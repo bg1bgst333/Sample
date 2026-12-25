@@ -254,7 +254,7 @@ INT_PTR CALLBACK DialogProc(HWND hwndDlg, UINT uMsg, WPARAM wParam, LPARAM lPara
 					hWndMC = GetDlgItem(hwndDlg, IDC_MONTHCAL);	// GetDlgItemでIDC_MONTHCALのウィンドウハンドルを取得.
 
 
-					// カレンダー同士の表示の形を設定する.
+					// カレンダーの表示の形を設定する.
 					MonthCal_SetCurrentView(hWndMC, MCMV_YEAR);	// MonthCal_SetCurrentViewで, 表示の形を年の一覧(MCMV_YEAR)に設定.
 					ShowView(hwndDlg, MCMV_YEAR);	// ShowViewで設定した表示の形の名前を表示.
 
