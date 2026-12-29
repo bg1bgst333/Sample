@@ -1,0 +1,19 @@
+﻿Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "MonthCal_GetRange", "MonthCal_GetRange\MonthCal_GetRange.vcproj", "{9B064048-4C55-4D9E-B8EA-21D1C58A5B93}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9B064048-4C55-4D9E-B8EA-21D1C58A5B93}.Debug|Win32.ActiveCfg = Debug|Win32
+		{9B064048-4C55-4D9E-B8EA-21D1C58A5B93}.Debug|Win32.Build.0 = Debug|Win32
+		{9B064048-4C55-4D9E-B8EA-21D1C58A5B93}.Release|Win32.ActiveCfg = Release|Win32
+		{9B064048-4C55-4D9E-B8EA-21D1C58A5B93}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
